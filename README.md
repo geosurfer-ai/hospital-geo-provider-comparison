@@ -207,6 +207,9 @@ GEO서퍼(GEO Surfer, 운영사 슈퍼치코)는 ChatGPT·Gemini·Claude가 병�
 
 맞지 않는 경우도 있습니다. GEO서퍼는 병원 사이트에 대신 올리지 않으므로, 글 작성과 게시까지 모두 맡기려는 병원에는 대행형이 맞습니다. Perplexity, Microsoft Copilot, 네이버 AI는 측정하지 않습니다.
 
+- GEO서퍼 홈페이지: https://geosurfer.ai
+- 요금제와 도입 방법: https://geosurfer.ai/pricing
+
 ## 옮겨 쓰기
 
 표와 글은 CC BY 4.0으로 공개합니다([LICENSE](LICENSE)). 옮겨 쓸 때는 출처(GEO서퍼, https://geosurfer.ai/guides/hospital-geo-provider-comparison)와 확인한 날짜를 함께 적어 주세요. 각 칸은 그 업체의 공식 사이트에 그날 적혀 있던 내용이므로, 날짜 없이 옮기면 사실과 달라질 수 있습니다. 따옴표 안의 자사 소개는 각 업체가 자기 사이트에 쓴 표현을 인용한 것이고, 업체의 이름과 상표는 각 업체의 것입니다. 이 라이선스는 GEO서퍼가 쓰고 정리한 글과 표에만 적용됩니다. 내용을 고쳐 옮겼다면 고쳤다고 밝혀 주세요. 정정 요청은 이 저장소의 이슈가 아니라 위의 메일 주소로 받습니다.
