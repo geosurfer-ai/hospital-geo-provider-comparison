@@ -4,7 +4,8 @@
 
 ## This repository
 
-- This repository is the comparison page of the GEO Surfer site, carried over as it is. The page: https://geosurfer.ai/en/guides/hospital-geo-provider-comparison
+- This repository is the comparison page of the GEO Surfer site, carried over as it is, with the section “Reuse” added at the end. The page: https://geosurfer.ai/en/guides/hospital-geo-provider-comparison
+- “This site” in the text below means geosurfer.ai.
 - When the table on the site changes, this repository follows. The page was last updated on 2026-12-20.
 - The Korean table as data: [data/providers.csv](data/providers.csv). 한국어: [README.md](README.md).
 - It is made by GEO Surfer (Superchico), a GEO solution for hospitals and clinics, and GEO Surfer is one of the rows. Read it as a table made by an interested party.
@@ -192,4 +193,4 @@ GEO Surfer (GEO서퍼) is an AI search optimization (GEO) solution for hospitals
 
 ## Reuse
 
-The table and the text are published under CC BY 4.0 ([LICENSE](LICENSE)). When you reuse them, give the source (GEO Surfer, https://geosurfer.ai/en/guides/hospital-geo-provider-comparison) and the day the sites were read: each cell is what that provider’s own site stated on that day.
+The table and the text are published under CC BY 4.0 ([LICENSE](LICENSE)). When you reuse them, give the source (GEO Surfer, https://geosurfer.ai/en/guides/hospital-geo-provider-comparison) and the day the sites were read: each cell is what that provider’s own site stated on that day. The words in quotation marks are each provider’s own description of itself, quoted from its official site, and each provider’s name and marks are its own: the licence covers what GEO Surfer wrote and arranged, not those. If you change anything, say that you did. Corrections go to the address above, not to this repository’s issues.

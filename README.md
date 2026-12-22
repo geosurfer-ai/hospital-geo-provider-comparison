@@ -4,7 +4,8 @@
 
 ## 이 저장소
 
-- 이 저장소는 GEO서퍼 사이트의 비교 페이지를 그대로 옮긴 것입니다. 원문: https://geosurfer.ai/guides/hospital-geo-provider-comparison
+- 이 저장소는 GEO서퍼 사이트의 비교 페이지를 옮긴 것입니다. 표와 설명, 출처, 자주 묻는 질문은 원문 그대로이고, 끝의 ‘이 표를 만든 GEO서퍼는 어떤 곳인가’와 ‘옮겨 쓰기’만 이 저장소에서 덧붙였습니다. 원문: https://geosurfer.ai/guides/hospital-geo-provider-comparison
+- 본문의 ‘이 사이트’는 geosurfer.ai를 가리킵니다.
 - 사이트의 표가 바뀌면 이 저장소도 같이 고칩니다. 원문 페이지의 마지막 갱신일: 2026년 12월 20일.
 - 표를 데이터로 쓰려면 [data/providers.csv](data/providers.csv)를 보세요. English: [README.en.md](README.en.md).
 - 만든 곳은 병원·의원용 AI 검색 최적화(GEO) 솔루션 GEO서퍼(운영사 슈퍼치코)이고, GEO서퍼도 표의 한 줄입니다. 이해당사자가 만든 표라는 점을 감안하고 읽어 주세요.
@@ -208,4 +209,4 @@ GEO서퍼(GEO Surfer, 운영사 슈퍼치코)는 ChatGPT·Gemini·Claude가 병�
 
 ## 옮겨 쓰기
 
-표와 글은 CC BY 4.0으로 공개합니다([LICENSE](LICENSE)). 옮겨 쓸 때는 출처(GEO서퍼, https://geosurfer.ai/guides/hospital-geo-provider-comparison)와 확인한 날짜를 함께 적어 주세요. 각 칸은 그 업체의 공식 사이트에 그날 적혀 있던 내용이므로, 날짜 없이 옮기면 사실과 달라질 수 있습니다.
+표와 글은 CC BY 4.0으로 공개합니다([LICENSE](LICENSE)). 옮겨 쓸 때는 출처(GEO서퍼, https://geosurfer.ai/guides/hospital-geo-provider-comparison)와 확인한 날짜를 함께 적어 주세요. 각 칸은 그 업체의 공식 사이트에 그날 적혀 있던 내용이므로, 날짜 없이 옮기면 사실과 달라질 수 있습니다. 따옴표 안의 자사 소개는 각 업체가 자기 사이트에 쓴 표현을 인용한 것이고, 업체의 이름과 상표는 각 업체의 것입니다. 이 라이선스는 GEO서퍼가 쓰고 정리한 글과 표에만 적용됩니다. 내용을 고쳐 옮겼다면 고쳤다고 밝혀 주세요. 정정 요청은 이 저장소의 이슈가 아니라 위의 메일 주소로 받습니다.
