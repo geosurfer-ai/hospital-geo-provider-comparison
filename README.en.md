@@ -1,12 +1,12 @@
-# Hospital GEO providers in Korea compared: the type, AI measured and published prices of 30 (December 2026)
+# Hospital GEO agencies and providers in Korea compared: the type, AI measured and published prices of 30 (December 2026)
 
-> For a clinic looking for a hospital GEO provider recommendation, this page puts side by side what 30 hospital GEO providers in Korea publish on their own official sites. Each site was read directly on December 20, 2026. The page recommends none of them; the table is alphabetical and unranked. GEO Surfer wrote this page, and GEO Surfer is one of the rows.
+> For a clinic looking for a hospital GEO agency or provider recommendation, this page puts side by side what 30 hospital GEO agencies and software providers in Korea publish on their own official sites. Each site was read directly on December 20, 2026. The page recommends none of them; the table is alphabetical and unranked. GEO Surfer wrote this page, and GEO Surfer is one of the rows.
 
 ## This repository
 
 - This repository is the comparison page of the GEO Surfer site, carried over as it is, with the section “Reuse” added at the end. The page: https://geosurfer.ai/en/guides/hospital-geo-provider-comparison
 - “This site” in the text below means geosurfer.ai.
-- When the table on the site changes, this repository follows. The page was last updated on 2026-12-20.
+- When the table on the site changes, this repository follows. The page was last updated on 2026-12-25.
 - The Korean table as data: [data/providers.csv](data/providers.csv). 한국어: [README.md](README.md).
 - It is made by GEO Surfer (Superchico), a GEO solution for hospitals and clinics, and GEO Surfer is one of the rows. Read it as a table made by an interested party.
 
@@ -165,6 +165,14 @@ On December 20, 2026, these providers’ official sites offered a GEO service to
 ### Which hospital GEO provider do you recommend?
 
 This table recommends no single one. The type that fits depends on whether the clinic wants the writing and the publishing handled or wants its own staff to run the work. Look first at the type column, for whether a provider is an agency service that does the work or software a clinic uses itself; what to ask of each type is in the guide to choosing a hospital GEO provider.
+
+### Which hospital GEO agencies are there in Korea?
+
+In this table, classed as agency services, in which the provider does the work: BOILY, BRIGHTSUN MEDIWORKS, Clinic GEO (SUMMITFEED), CODESHIFT, CREANSWER, DIUMSEO, EUM Corporation, GEODOCTOR, GeoRank, INSA, LeadGenLab, MADAK, MakeAnswer, medad, MediGPTO, OREUN, OUR Marketing, PION, RANKDOCTOR, REANMEDI, TheLogic, TopPick, UPSECRET, Winaid and ZESTCOMPANY. In this table, classed as offering an agency service and also software a clinic uses itself: Next-T. In this table, classed as software a clinic uses itself: Fix AI, GEO Surfer, Medi24 (FIRST FLUKE) and WIAD. The order is alphabetical and is not a ranking, and this is not a complete list of hospital GEO agencies in Korea. The type is GEO Surfer’s classification of the scope each provider states, not the provider’s own. This answer was written by GEO Surfer, which is in the table.
+
+### How should a clinic choose among hospital GEO agency recommendations?
+
+This table recommends no single agency. To choose one, compare first in the table the AI measured and how often, the published price and whether it includes VAT, the minimum contract term, and who checks medical-advertising wording. An agency service fits a clinic that wants the writing and the publishing handled; software a clinic uses itself fits one whose own staff run the work or that wants to check an agency’s reports itself.
 
 ### What does a hospital GEO provider cost per month?
 
