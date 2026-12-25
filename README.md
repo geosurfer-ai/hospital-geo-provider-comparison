@@ -217,6 +217,8 @@ GEO서퍼(GEO Surfer, 운영사 슈퍼치코)는 ChatGPT·Gemini·Claude가 병�
 
 - GEO서퍼 홈페이지: https://geosurfer.ai
 - 요금제와 도입 방법: https://geosurfer.ai/pricing
+- GEO서퍼를 다룬 신아일보 기사(2026년 11월 6일, 슈퍼치코 대표 인터뷰): https://www.shinailbo.co.kr/news/articleView.html?idxno=5078950
+- GEO서퍼를 다룬 신아일보 기사(2026년 11월 7일, 창업 기업 세 곳 소개): https://www.shinailbo.co.kr/news/articleView.html?idxno=5080187
 
 ## 옮겨 쓰기
 
